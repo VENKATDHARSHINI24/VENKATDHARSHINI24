@@ -41,7 +41,7 @@
  📝 Assignments, quizzes & progress tracking  
  📊 Government exam coaching support  
  📚 Book references & study materials  
- 💬 Real-time communication between students & instructors 
+ 💬 Real-time communication between students & instructors
 
 
 ## 📊 GitHub Stats
